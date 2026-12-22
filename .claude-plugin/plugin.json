@@ -1,0 +1,8 @@
+{
+  "name": "audit-before-install",
+  "version": "0.1.0",
+  "description": "Audit agent skills, plugins and MCP servers before installing them: explain everything they can do, or do not install.",
+  "author": { "name": "Yuyo34" },
+  "license": "MIT",
+  "keywords": ["security", "audit", "skills", "supply-chain"]
+}

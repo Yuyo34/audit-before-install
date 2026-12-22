@@ -1,0 +1,11 @@
+{
+  "name": "audit-before-install",
+  "owner": { "name": "Yuyo34" },
+  "plugins": [
+    {
+      "name": "audit-before-install",
+      "source": "./",
+      "description": "Audit agent skills, plugins and MCP servers before installing them."
+    }
+  ]
+}
